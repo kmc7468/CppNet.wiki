@@ -33,7 +33,7 @@
 **S** [[ToUInt64(std::array<Byte, 8>)|BitConverter.ToUInt64(std::array<Byte, 8>) 함수]]: 바이트 배열을 UInt64 값으로 변환합니다.
 
 ## 필드
-[[IsLittleEndian|BitConverter.IsLittleEndian 필드]]: 이 컴퓨터의 메모리 저장 방식이 BigEndian이면 false, LittleEndian이면 true입니다.
+**S** [[IsLittleEndian|BitConverter.IsLittleEndian 필드]]: 이 컴퓨터의 메모리 저장 방식이 BigEndian이면 false, LittleEndian이면 true입니다.
 
 ## 예제
 - 예제1: 이 예제는 16비트 정수를 바이트 배열로 바꾸고 출력한 다음 다시 16비트 정수로 바꾸는 예제입니다.<br>
