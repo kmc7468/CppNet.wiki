@@ -1,0 +1,42 @@
+# System 네임스페이스
+System 네임스페이스에는 기본적인 클래스나 인터페이스 등이 포함되어 있습니다.
+
+## 클래스
+[[BitConverter|BitConverter 클래스 (System)]]: 기본 데이터 형식 및 바이트 배열을 변환할 수 있는 함수들을 제공합니다.<br>
+[[Console|Console 클래스 (System)]]: 콘솔 응용 프로그램을 위한 콘솔 관련 함수들을 제공합니다.<br>
+[[Converter|Converter 클래스 (System)]]: 기본 데이터 형식을 다른 데이터 형식으로 변환합니다.<br>
+[[DateTime|DateTime 클래스 (System)]]: 날짜와 시간을 나타냅니다.<br>
+[[DoubleT|DoubleT 클래스 (System)]]: Double 별칭을 기반으로 둔 확장 8바이트 실수입니다.<br>
+[[Exception|Exception 클래스 (System)]]: 런타임시 발생하는 오류입니다.<br>
+[[FormatException|FormatException 클래스 (System)]]: 포맷 또는 구성이 잘못되어 발생하는 오류입니다.<br>
+[[InvalidCastException|InvalidCastException 클래스 (System)]]: 잘못된 형변환으로 인해 발생하는 오류입니다.<br>
+[[InvalidOperationException|InvalidOperationException 클래스 (System)]]: 함수 호출이 유효하지 않을때 발생하는 오류입니다.<br>
+[[Math|Math 클래스 (System)]]: 수학과 관련된 함수와 상수 등이 제공됩니다.<br>
+[[NotImplementedException|NotImplementedException 클래스 (System)]]: 함수 등이 구현되지 않았을때 발생하는 오류입니다.<br>
+[[Object|Object 클래스 (System)]]: CSClasses가 직접 만든 모든 인터페이스와 클래스, 구조체의 부모 클래스입니다.<br>
+[[Random|Random 클래스 (System)]]: 난수를 생성합니다.<br>
+[[TimeSpan|TimeSpan 클래스 (System)]]: 시간 간격을 나타냅니다.
+
+## 인터페이스
+[[ICloneable|ICloneable 인터페이스 (System)]]: 인스턴스의 복사를 위한 추상 함수를 제공합니다.<br>
+[[IComparable<T>|IComparable<T> 인터페이스 (System)]]: 인스턴스의 비교를 위한 추상 함수를 제공합니다.<br>
+[[IConvertible|IConvertible 인터페이스 (System)]]: 다른 데이터 형식으로 변환하는 추상 함수들을 제공합니다.<br>
+[[IEquatable<T>|IEquatable<T> 인터페이스 (System)]]: 인스턴스의 비교를 위한 추상 함수를 제공합니다.<br>
+[[IFormatProvider|IFormatProvider 인터페이스 (System)]]: 서식 지정을 제어하는 메커니즘을 제공합니다.<br>
+[[IFormattable|IFormattable 인터페이스 (System)]]: 개체의 값을 문자열으로 나타내는 함수들을 제공합니다.
+
+## 별칭
+[[Boolean|Boolean 별칭 (System)]]: `bool`의 별칭입니다.<br>
+[[Byte|Byte 별칭 (System)]]: `std::uint8_t`의 별칭입니다.<br>
+[[Char|Char 별칭 (System)]]: `wchar_t`의 별칭입니다.<br>
+[[Double|Double 별칭 (System)]]: `double`의 별칭입니다.<br>
+[[Func|Func 별칭 (System)]]: `std::function`의 별칭입니다.<br>
+[[Int16|Int16 별칭 (System)]]: `std::int16_t`의 별칭입니다.<br>
+[[Int32|Int32 별칭 (System)]]: `std::int32_t`의 별칭입니다.<br>
+[[Int64|Int64 별칭 (System)]]: `std::int64_t`의 별칭입니다.<br>
+[[SByte|SByte 별칭 (System)]]: `std::int8_t`의 별칭입니다.<br>
+[[Single|Single 별칭 (System)]]: `float`의 별칭입니다.<br>
+[[String|String 별칭 (System)]]: `std::wstring`의 별칭입니다.<br>
+[[UInt16|UInt16 별칭 (System)]]: `std::uint16_t`의 별칭입니다.<br>
+[[UInt32|UInt32 별칭 (System)]]: `std::uint32_t`의 별칭입니다.<br>
+[[UInt64|UInt64 별칭 (System)]]: `std::uint64_t`의 별칭입니다.
