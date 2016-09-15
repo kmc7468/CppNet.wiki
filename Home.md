@@ -1,1 +1,4 @@
-Welcome to the CSClasses wiki!
+CSClasses 위키에 오신것을 환영합니다! 이 위키는 줄여서 CSWiki 라 부를 수 있습니다. 이 위키에는 CSClasses와 관련된 정보를 수록할 예정입니다. MSDN 같은거죠!
+
+## 볼만한 문서
+[[System 네임스페이스]]
