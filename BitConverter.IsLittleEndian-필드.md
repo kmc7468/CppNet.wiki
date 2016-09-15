@@ -17,3 +17,6 @@ LittleEndian은 최상위 비트가 최상위 메모리에 있으며 BigEndian�
 2비트씩 나누어 처리한다고 가정했을 경우입니다.<br>
 **Little Endian:** 56 34 12<br>
 **Big Endian:** 12 34 56
+
+## 버전 정보
+개발버전부터 사용 가능
