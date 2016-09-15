@@ -52,7 +52,7 @@ int main()
 
     Int16 back = BitConverter::ToInt16(arr);
 
-    Console::WriteLine(back);
+    Console::WriteLine((Int16)back);
 
     return 0;
 }
