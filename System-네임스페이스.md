@@ -5,6 +5,7 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[BitConverter|BitConverter 클래스 (System)]]: 기본 데이터 형식 및 바이트 배열을 변환할 수 있는 함수들을 제공합니다.<br>
 [[Console|Console 클래스 (System)]]: 콘솔 응용 프로그램을 위한 콘솔 관련 함수들을 제공합니다.<br>
 [[Converter|Converter 클래스 (System)]]: 기본 데이터 형식을 다른 데이터 형식으로 변환합니다.<br>
+[[Char|Char 클래스 (System)]]: 유니코드 문자를 나타낼때 사용합니다.<br>
 [[DateTime|DateTime 클래스 (System)]]: 날짜와 시간을 나타냅니다.<br>
 [[DoubleT|DoubleT 클래스 (System)]]: Double 별칭을 기반으로 둔 확장 8바이트 실수입니다.<br>
 [[Exception|Exception 클래스 (System)]]: 런타임시 발생하는 오류입니다.<br>
@@ -28,7 +29,6 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 ## 별칭
 [[Boolean|Boolean 별칭 (System)]]: `bool`의 별칭입니다.<br>
 [[Byte|Byte 별칭 (System)]]: `std::uint8_t`의 별칭입니다.<br>
-[[Char|Char 별칭 (System)]]: `wchar_t`의 별칭입니다.<br>
 [[Double|Double 별칭 (System)]]: `double`의 별칭입니다.<br>
 [[Func|Func 별칭 (System)]]: `std::function`의 별칭입니다.<br>
 [[Int16|Int16 별칭 (System)]]: `std::int16_t`의 별칭입니다.<br>
@@ -36,7 +36,7 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[Int64|Int64 별칭 (System)]]: `std::int64_t`의 별칭입니다.<br>
 [[SByte|SByte 별칭 (System)]]: `std::int8_t`의 별칭입니다.<br>
 [[Single|Single 별칭 (System)]]: `float`의 별칭입니다.<br>
-[[String|String 별칭 (System)]]: `std::wstring`의 별칭입니다.<br>
+[[String|String 별칭 (System)]]: `std::string`의 별칭입니다.<br>
 [[UInt16|UInt16 별칭 (System)]]: `std::uint16_t`의 별칭입니다.<br>
 [[UInt32|UInt32 별칭 (System)]]: `std::uint32_t`의 별칭입니다.<br>
 [[UInt64|UInt64 별칭 (System)]]: `std::uint64_t`의 별칭입니다.
