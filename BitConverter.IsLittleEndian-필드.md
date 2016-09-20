@@ -1,3 +1,4 @@
+수정 시간: 2016년 9월 20일 오후 8시 29분 (UTC+9)<br><br>
 이 컴퓨터의 메모리 저장 방식이 BigEndian이면 false, LittleEndian이면 true입니다.<br>
 **네임스페이스: [[System|System 네임스페이스]]**
 
