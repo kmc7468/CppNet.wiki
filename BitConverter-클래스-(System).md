@@ -1,4 +1,4 @@
-수정 시간: 2016년 9월 20일 오후 5시 7분 (UTC+9)<br><br>
+수정 시간: 2016년 9월 20일 오후 5시 35분 (UTC+9)<br><br>
 기본 데이터 형식 및 바이트 배열을 변환할 수 있는 함수들을 제공합니다.<br>
 **네임스페이스: System**
 
@@ -22,19 +22,19 @@
 **S** [[GetBytes(UInt32)|BitConverter.GetBytes(UInt32) 함수]]: 지정된 UInt32 값을 바이트 배열로 만듭니다.<br>
 **S** [[GetBytes(UInt64)|BitConverter.GetBytes(UInt64) 함수]]: 지정된 UInt64 값을 바이트 배열로 만듭니다.<br>
 **S** [[Int64BitsToDouble(Int64)|BitConverter.Int64BitsToDouble(Int64) 함수]]: 지정된 Int64 값을 64비트 부동 소수점 실수로 변환합니다.<br>
-**S** [[ToBoolean(std::array<Byte, 1>)|BitConverter.ToBoolean(std::array<Byte, 1>) 함수]]: 바이트 배열을 Boolean 값으로 변환합니다.<br>
-**S** [[ToChar(std::array<Byte, 2>)|BitConverter.ToChar(std::array<Byte, 2>) 함수]]: 바이트 배열을 Char 값으로 변환합니다.<br>
-**S** [[ToDouble(std::array<Byte, 8>)|BitConverter.ToDouble(std::array<Byte, 8>) 함수]]: 바이트 배열을 Double 값으로 변환합니다.<br>
-**S** [[ToInt16(std::array<Byte, 2>)|BitConverter.ToInt16(std::array<Byte, 2>) 함수]]: 바이트 배열을 Int16 값으로 변환합니다.<br>
-**S** [[ToInt32(std::array<Byte, 4>)|BitConverter.ToInt32(std::array<Byte, 4>) 함수]]: 바이트 배열을 Int32 값으로 변환합니다.<br>
-**S** [[ToInt64(std::array<Byte, 8>)|BitConverter.ToInt64(std::array<Byte, 8>) 함수]]: 바이트 배열을 Int64 값으로 변환합니다.<br>
-**S** [[ToSingle(std::array<Byte, 4>)|BitConverter.ToSingle(std::array<Byte, 4>) 함수]]: 바이트 배열을 Single 값으로 변환합니다.<br>
-**S** [[ToUInt16(std::array<Byte, 2>)|BitConverter.ToUInt16(std::array<Byte, 2>) 함수]]: 바이트 배열을 UInt16 값으로 변환합니다.<br>
-**S** [[ToUInt32(std::array<Byte, 4>)|BitConverter.ToUInt32(std::array<Byte, 4>) 함수]]: 바이트 배열을 UInt32 값으로 변환합니다.<br>
-**S** [[ToUInt64(std::array<Byte, 8>)|BitConverter.ToUInt64(std::array<Byte, 8>) 함수]]: 바이트 배열을 UInt64 값으로 변환합니다.<br>
-**S T** [[BytesToBinString(std::array<Byte, size_t>)|BitConverter.BytesToBinString(std::array<Byte, size_t> 함수]]: 바이트 배열을 2진수 문자열로 바꿉니다.<br>
+**S** [[ToBoolean(std::array&lt;Byte, 1&gt;)|BitConverter.ToBoolean(std::array&lt;Byte, 1&gt;) 함수]]: 바이트 배열을 Boolean 값으로 변환합니다.<br>
+**S** [[ToChar(std::array&lt;Byte, 2&gt;)|BitConverter.ToChar(std::array&lt;Byte, 2&gt;) 함수]]: 바이트 배열을 Char 값으로 변환합니다.<br>
+**S** [[ToDouble(std::array&lt;Byte, 8&gt;)|BitConverter.ToDouble(std::array&lt;Byte, 8&gt;) 함수]]: 바이트 배열을 Double 값으로 변환합니다.<br>
+**S** [[ToInt16(std::array&lt;Byte, 2&gt;)|BitConverter.ToInt16(std::array&lt;Byte, 2&gt;) 함수]]: 바이트 배열을 Int16 값으로 변환합니다.<br>
+**S** [[ToInt32(std::array&lt;Byte, 4&gt;)|BitConverter.ToInt32(std::array&lt;Byte, 4&gt;) 함수]]: 바이트 배열을 Int32 값으로 변환합니다.<br>
+**S** [[ToInt64(std::array&lt;Byte, 8&gt;)|BitConverter.ToInt64(std::array&lt;Byte, 8&gt;) 함수]]: 바이트 배열을 Int64 값으로 변환합니다.<br>
+**S** [[ToSingle(std::array&lt;Byte, 4&gt;)|BitConverter.ToSingle(std::array&lt;Byte, 4&gt;) 함수]]: 바이트 배열을 Single 값으로 변환합니다.<br>
+**S** [[ToUInt16(std::array&lt;Byte, 2&gt;)|BitConverter.ToUInt16(std::array&lt;Byte, 2&gt;) 함수]]: 바이트 배열을 UInt16 값으로 변환합니다.<br>
+**S** [[ToUInt32(std::array&lt;Byte, 4&gt;)|BitConverter.ToUInt32(std::array&lt;Byte, 4&gt;) 함수]]: 바이트 배열을 UInt32 값으로 변환합니다.<br>
+**S** [[ToUInt64(std::array&lt;Byte, 8&gt;)|BitConverter.ToUInt64(std::array&lt;Byte, 8&gt;) 함수]]: 바이트 배열을 UInt64 값으로 변환합니다.<br>
+**S T** [[BytesToBinString(std::array&lt;Byte, size_t&gt;)|BitConverter.BytesToBinString(std::array&lt;Byte, size_t&gt; 함수]]: 바이트 배열을 2진수 문자열로 바꿉니다.<br>
 **S T** [[BinStringToBytes(const String&)|BitConverter.BinStringToBytes(const String&) 함수]]: 2진수 문자열을 바이트 배열로 바꿉니다.<br>
-**S T** [[BytesToHexString(std::array<Byte, size_t>)|BitConverter.BytesToHexString(std::array<Byte, size_t>) 함수]]: 바이트 배열을 16진수 문자열로 바꿉니다.<br>
+**S T** [[BytesToHexString(std::array&lt;Byte, size_t&gt;)|BitConverter.BytesToHexString(std::array&lt;Byte, size_t&gt;) 함수]]: 바이트 배열을 16진수 문자열로 바꿉니다.<br>
 **S T** [[HexStringToBytes(const String&)|BitConverter.HexStringToBytes(const String&) 함수]]: 16진수 문자열을 바이트 배열로 바꿉니다.<br>
 
 ## 필드
