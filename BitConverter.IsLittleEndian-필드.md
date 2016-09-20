@@ -1,5 +1,5 @@
 이 컴퓨터의 메모리 저장 방식이 BigEndian이면 false, LittleEndian이면 true입니다.<br>
-**네임스페이스: System**
+**네임스페이스: [[System|System 네임스페이스]]**
 
 ## 구문
 ```
