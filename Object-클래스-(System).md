@@ -11,7 +11,7 @@ CSClasses가 직접 만든 모든 인터페이스와 클래스, 구조체의 부
 **S** [[Equals(Object, Object)|Object.Equals(Object, Object) 함수]]: 두 Object 인스턴스를 비교합니다.<br>
 **S** [[ReferenceEquals(Object, Object)|Object.ReferenceEquals(Object, Object) 함수]]: 두 Object 인스턴스의 주소를 비교합니다.<br>
 **V** [[Equals(Object)|Object.Equals(Object) 함수]]: 현재 Object 인스턴스와 다른 Object 인스턴스를 비교합니다.<br>
-**V** [[ToString|Object.ToString 함수]]: 현재 Object 인스턴스를 문자열로 나타냅니다.
+**V** **C** [[ToString(void)|Object.ToString(void) 함수]]: 현재 Object 인스턴스를 문자열로 나타냅니다.
 
 ## 연산자
 **V** [[같음(==)|Object.== 연산자]]: 두 Object 인스턴스가 같으면 true, 다르면 false를 반환합니다.<br>
