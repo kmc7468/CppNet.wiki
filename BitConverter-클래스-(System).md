@@ -1,3 +1,4 @@
+수정 시간: 2016년 9월 20일 오후 5시 7분 (UTC+9)<br><br>
 기본 데이터 형식 및 바이트 배열을 변환할 수 있는 함수들을 제공합니다.<br>
 **네임스페이스: System**
 
@@ -30,7 +31,11 @@
 **S** [[ToSingle(std::array<Byte, 4>)|BitConverter.ToSingle(std::array<Byte, 4>) 함수]]: 바이트 배열을 Single 값으로 변환합니다.<br>
 **S** [[ToUInt16(std::array<Byte, 2>)|BitConverter.ToUInt16(std::array<Byte, 2>) 함수]]: 바이트 배열을 UInt16 값으로 변환합니다.<br>
 **S** [[ToUInt32(std::array<Byte, 4>)|BitConverter.ToUInt32(std::array<Byte, 4>) 함수]]: 바이트 배열을 UInt32 값으로 변환합니다.<br>
-**S** [[ToUInt64(std::array<Byte, 8>)|BitConverter.ToUInt64(std::array<Byte, 8>) 함수]]: 바이트 배열을 UInt64 값으로 변환합니다.
+**S** [[ToUInt64(std::array<Byte, 8>)|BitConverter.ToUInt64(std::array<Byte, 8>) 함수]]: 바이트 배열을 UInt64 값으로 변환합니다.<br>
+**S T** [[BytesToBinString(std::array<Byte, size_t>)|BitConverter.BytesToBinString(std::array<Byte, size_t> 함수]]: 바이트 배열을 2진수 문자열로 바꿉니다.<br>
+**S T** [[BinStringToBytes(const String&)|BitConverter.BinStringToBytes(const String&) 함수]]: 2진수 문자열을 바이트 배열로 바꿉니다.<br>
+**S T** [[BytesToHexString(std::array<Byte, size_t>)|BitConverter.BytesToHexString(std::array<Byte, size_t>) 함수]]: 바이트 배열을 16진수 문자열로 바꿉니다.<br>
+**S T** [[HexStringToBytes(const String&)|BitConverter.HexStringToBytes(const String&) 함수]]: 16진수 문자열을 바이트 배열로 바꿉니다.<br>
 
 ## 필드
 **S** [[IsLittleEndian|BitConverter.IsLittleEndian 필드]]: 이 컴퓨터의 메모리 저장 방식이 BigEndian이면 false, LittleEndian이면 true입니다.
@@ -61,6 +66,24 @@ int main()
 // 78
 // 32
 // 20000
+```
+- 예제2: 이 예제는 사용자로부터 메모리 주소를 입력받은 후 그 메모리에 있는 값을 2진수 및 16진수로 출력합니다.<br>
+```
+int main()
+{
+    String address_str = Console::ReadLine();
+    UInt64 address = std::stoull(address_str);
+
+    Byte* pointer = (Byte*)address; // 메모리 주소를 포인터에 집어 넣습니다.
+
+    std::array<Byte, 1> arr;
+    arr[0] = *pointer; // 포인터가 가르키는 메모리 주소의 값을 배열에 넣습니다.
+
+    Console::WriteLine(BitConverter::BytesToBinString(arr));
+    Console::WriteLine(BitConverter::BytesToHexString(arr));
+
+    return 0;
+}
 ```
 
 ## 버전 정보
