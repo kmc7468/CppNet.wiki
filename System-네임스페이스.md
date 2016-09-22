@@ -31,7 +31,7 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[Boolean|Boolean 별칭 (System)]]: `bool`의 별칭입니다.<br>
 [[Byte|Byte 별칭 (System)]]: `std::uint8_t`의 별칭입니다.<br>
 [[Double|Double 별칭 (System)]]: `double`의 별칭입니다.<br>
-[[Func|Func 별칭 (System)]]: `std::function`의 별칭입니다.<br>
+**T** [[Func|Func 별칭 (System)]]: `std::function`의 별칭입니다.<br>
 [[Int16|Int16 별칭 (System)]]: `std::int16_t`의 별칭입니다.<br>
 [[Int32|Int32 별칭 (System)]]: `std::int32_t`의 별칭입니다.<br>
 [[Int64|Int64 별칭 (System)]]: `std::int64_t`의 별칭입니다.<br>
