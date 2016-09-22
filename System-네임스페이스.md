@@ -1,10 +1,10 @@
-수정 시간: 2016년 9월 22일 오후 10시 33분 (UTC+9)<br><br>
+수정 시간: 2016년 9월 22일 오후 10시 46분 (UTC+9)<br><br>
 System 네임스페이스에는 기본적인 클래스나 인터페이스 등이 포함되어 있습니다.
 
 ## 클래스
 [[BitConverter|BitConverter 클래스 (System)]]: 기본 데이터 형식 및 바이트 배열을 변환할 수 있는 함수들을 제공합니다.<br>
 [[Console|Console 클래스 (System)]]: 콘솔 응용 프로그램을 위한 콘솔 관련 함수들을 제공합니다.<br>
-[[Converter|Converter 클래스 (System)]]: 기본 데이터 형식을 다른 데이터 형식으로 변환합니다.<br>
+[[Convert|Convert 클래스 (System)]]: 기본 데이터 형식을 다른 데이터 형식으로 변환합니다.<br>
 [[Char|Char 클래스 (System)]]: 유니코드 문자를 나타낼때 사용합니다.<br>
 [[DateTime|DateTime 클래스 (System)]]: 날짜와 시간을 나타냅니다.<br>
 [[DoubleT|DoubleT 클래스 (System)]]: Double 별칭을 기반으로 둔 확장 8바이트 실수입니다.<br>
