@@ -1,4 +1,4 @@
-수정 시간: 2016년 9월 22일 오후 10시 40분 (UTC+9)<br><br>
+수정 시간: 2016년 9월 22일 오후 10시 45분 (UTC+9)<br><br>
 인스턴스의 복사를 위한 추상 함수를 제공합니다.<br>
 **네임스페이스: [[System|System 네임스페이스]]**
 
@@ -7,7 +7,7 @@
   - System.ICloneable
 
 ## 구문
-```interface ICloneable```
+```interface ICloneable : private Object```
 
 ## 함수
 **A** [[Clone(void)|ICloneable.Clone(void) 함수]]: 인스턴스를 복사하는 추상 함수입니다.
