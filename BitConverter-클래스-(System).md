@@ -1,4 +1,4 @@
-수정 시간: 2016년 9월 20일 오후 5시 35분 (UTC+9)<br><br>
+수정 시간: 2016년 9월 22일 오후 7시 56분 (UTC+9)<br><br>
 기본 데이터 형식 및 바이트 배열을 변환할 수 있는 함수들을 제공합니다.<br>
 **네임스페이스: [[System|System 네임스페이스]]**
 
@@ -32,7 +32,7 @@
 **S** [[ToUInt16(std::array&lt;Byte, 2&gt;)|BitConverter.ToUInt16(std::array&lt;Byte, 2&gt;) 함수]]: 바이트 배열을 UInt16 값으로 변환합니다.<br>
 **S** [[ToUInt32(std::array&lt;Byte, 4&gt;)|BitConverter.ToUInt32(std::array&lt;Byte, 4&gt;) 함수]]: 바이트 배열을 UInt32 값으로 변환합니다.<br>
 **S** [[ToUInt64(std::array&lt;Byte, 8&gt;)|BitConverter.ToUInt64(std::array&lt;Byte, 8&gt;) 함수]]: 바이트 배열을 UInt64 값으로 변환합니다.<br>
-**S T** [[BytesToBinString(std::array&lt;Byte, size_t&gt;)|BitConverter.BytesToBinString(std::array&lt;Byte, size_t&gt; 함수]]: 바이트 배열을 2진수 문자열로 바꿉니다.<br>
+**S T** [[BytesToBinString(std::array&lt;Byte, size_t&gt;)|BitConverter.BytesToBinString(std::array&lt;Byte, size_t&gt;) 함수]]: 바이트 배열을 2진수 문자열로 바꿉니다.<br>
 **S T** [[BinStringToBytes(const String&)|BitConverter.BinStringToBytes(const String&) 함수]]: 2진수 문자열을 바이트 배열로 바꿉니다.<br>
 **S T** [[BytesToHexString(std::array&lt;Byte, size_t&gt;)|BitConverter.BytesToHexString(std::array&lt;Byte, size_t&gt;) 함수]]: 바이트 배열을 16진수 문자열로 바꿉니다.<br>
 **S T** [[HexStringToBytes(const String&)|BitConverter.HexStringToBytes(const String&) 함수]]: 16진수 문자열을 바이트 배열로 바꿉니다.<br>
