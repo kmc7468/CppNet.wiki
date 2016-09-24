@@ -1,9 +1,13 @@
-수정 시간: 2016년 9월 24일 오후 3시 10분 (UTC+9)<br><br>
+수정 시간: 2016년 9월 24일 오후 6시 11분 (UTC+9)<br><br>
 8바이트 정수형 2개로 이루어진 16바이트 초정밀 소수 클래스입니다.<br>
 **네임스페이스: [[CSClasses.KMC|CSClasses.KMC 네임스페이스]]**
 
 ## 구문
 ```class Decimal64 final```
+
+## 필드
+**S** [[MaxValue|Decimal64.MaxValue 필드]]: 이 클래스가 처리할 수 있는 가장 큰 수입니다.<br>
+**S** [[MinValue|Decimal64.MinValue 필드]]: 이 클래스가 처리할 수 있는 가장 작은 수입니다.
 
 ## 함수
 [[ToString(void)|Decimal64.ToString(void) 함수]]: 이 클래스에 저장된 정수부와 소수부를 문자열로 만들어 합칩니다.<br>
