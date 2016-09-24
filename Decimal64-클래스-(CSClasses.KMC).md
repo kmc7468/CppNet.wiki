@@ -1,4 +1,4 @@
-수정 시간: 2016년 9월 24일 오후 2시 52분 (UTC+9)<br><br>
+수정 시간: 2016년 9월 24일 오후 3시 10분 (UTC+9)<br><br>
 8바이트 정수형 2개로 이루어진 16바이트 초정밀 소수 클래스입니다.<br>
 **네임스페이스: [[CSClasses.KMC|CSClasses.KMC 네임스페이스]]**
 
@@ -28,6 +28,9 @@
 [[Decimal64(Int64, const String&)|Decimal64.Decimal64(Int64, const String&) 생성자]]: 인자의 값을 정수부와 소수부에 각각 넣습니다.<br>
 [[Decimal64(Decimal64&&)|Decimal64.Decimal64(Decimal64&&) 생성자]]: 인스턴스의 값을 복사하여 새 인스턴스를 만듭니다.<br>
 [[Decimal64(const Decimal64&)|Decimal64.Decimal64(const Decimal64&) 생성자]]: 인스턴스의 값을 복사하여 새 인스턴스를 만듭니다.
+
+## 설명
+8바이트 부호 있는 정수로 이루어진 정수부와 8바이트 부호 없는 정수로 이루어진 소수부를 기반으로 하는 16바이트 초정밀 소수 클래스로, static(kmc7468)의 [Decimal](https://github.com/kmc7468/Decimal) 프로젝트를 기반으로 하여 매우 많은 개선을 시킨 안정적이며 빠르고 정확도 높은 소수 클래스입니다.
 
 ## 버전 정보
 1.0.0 버전부터 사용 가능
