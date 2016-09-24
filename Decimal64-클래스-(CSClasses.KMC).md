@@ -5,16 +5,16 @@
 ## 구문
 ```class Decimal64 final```
 
-## 필드
-**S** [[MaxValue|Decimal64.MaxValue 필드]]: 이 클래스가 처리할 수 있는 가장 큰 수입니다.<br>
-**S** [[MinValue|Decimal64.MinValue 필드]]: 이 클래스가 처리할 수 있는 가장 작은 수입니다.
-
 ## 함수
 [[ToString(void)|Decimal64.ToString(void) 함수]]: 이 클래스에 저장된 정수부와 소수부를 문자열로 만들어 합칩니다.<br>
 [[ToString(size_t)|Decimal64.ToString(size_t) 함수]]: 이 클래스에 저장된 정수부와 소수부를 문자열로 만들되, 소수부는 지정된 범위까지만 나타냅니다.<br>
 [[ToReal64(void)|Decimal64.ToReal64(void) 함수]]: 이 클래스에 저장된 정수부와 소수부를 8바이트 부동소수점으로 바꿉니다.<br>
 [[ToReal64(size_t)|Decimal64.ToReal64(size_t) 함수]]: 이 클래스에 저장된 정수부와 소수부를 8바이트 부동소수점으로 바꾸되, 소수부는 지정된 범위까지만 바꿉니다.<br>
-[[ToInt64(void)|Decimal64.ToInt64(void) 함수]]: 이 클래스에 저장된 정수부를 반환합니다.<br>
+[[ToInt64(void)|Decimal64.ToInt64(void) 함수]]: 이 클래스에 저장된 정수부를 반환합니다.
+
+## 필드
+**S** [[MaxValue|Decimal64.MaxValue 필드]]: 이 클래스가 처리할 수 있는 가장 큰 수입니다.<br>
+**S** [[MinValue|Decimal64.MinValue 필드]]: 이 클래스가 처리할 수 있는 가장 작은 수입니다.
 
 ## 연산자
 [[덧셈(+)(const Decimal64&)|Decimal64.+(const Decimal64&) 연산자]]: 이 클래스에 저장된 정보와 인자로 넘어온 클래스에 저장된 정보를 더해 반환합니다.<br>
