@@ -3,11 +3,11 @@
 **네임스페이스: [[System|System 네임스페이스]]**
 
 ## 상속 계층 구조
-- [[System.Object|Object 클래스 (System)]]
+- **V** [[System.Object|Object 클래스 (System)]]
   - System.ICloneable
 
 ## 구문
-```interface ICloneable : private Object```
+```interface ICloneable : private virtual Object```
 
 ## 함수
 **A** [[Clone(void)|ICloneable.Clone(void) 함수]]: 인스턴스를 복사하는 추상 함수입니다.
