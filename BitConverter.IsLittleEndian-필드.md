@@ -5,7 +5,7 @@
 ## 구문
 ```
 public:
-    static const Boolean IsLittleEndian;
+    static const Boolean IsLittleEndian
 ```
 ### 필드 값
 **Type:** [[System.Boolean|Boolean 별칭 (System)]]
