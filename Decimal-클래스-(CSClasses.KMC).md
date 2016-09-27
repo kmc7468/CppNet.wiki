@@ -1,4 +1,4 @@
-수정 시간: 2016년 9월 27일 오후 5시<br><br>
+수정 시간: 2016년 9월 27일 오후 5시 33분<br><br>
 초 정밀 소수 클래스입니다.<br>
 **네임스페이스: [[CSClasses.KMC|CSClasses.KMC 네임스페이스]]**
 
@@ -14,8 +14,8 @@
 **O** [[다름(!=)(const Object&)|Decimal.!=(const Object&) 연산자]]: 같음 연산자와 정 반대의 값을 반환합니다. _[[System.Object|Object 클래스 (System)]]에서 상속됨_<br>
 [[대입(=)(const Decimal&)|Decimal.=(const Decimal&) 연산자]]: 다른 인스턴스의 데이터를 이 인스턴스로 복사합니다.<br>
 [[대입(=)(Decimal&&)|Decimal.=(Decimal&&) 연산자]]: 다른 인스턴스의 데이터를 이 인스턴스로 복사합니다.<br>
-[[덧셈(+)(const Decimal&)|Decimal.+(const Decimal&) 연산자]]: 두 소수 클래스를 더합니다.<br>
-[[덧셈(+)(Decimal&&)|Decimal.+(Decimal&&) 연산자]]: 두 소수 클래스를 더합니다.<br>
+**C** [[덧셈(+)(const Decimal&)|Decimal.+(const Decimal&) 연산자]]: 두 소수 클래스를 더합니다.<br>
+**C** [[덧셈(+)(Decimal&&)|Decimal.+(Decimal&&) 연산자]]: 두 소수 클래스를 더합니다.<br>
 [[더하기(+=)(const Decimal&)|Decimal.+=(const Decimal&) 연산자]]: 두 소수 클래스를 더한 뒤 현재 인스턴스에 더한 결과를 저장합니다.<br>
 [[더하기(+=)(Decimal&&)|Decimal.+=(Decimal&&) 연산자]]: 두 소수 클래스를 더한 뒤 현재 인스턴스에 더한 결과를 저장합니다.<br>
 [[증가(++)(void)|Decimal.++(void) 연산자]]: 현재 인스턴스에 1을 더하고 현재 인스턴스를 반환합니다.<br>
