@@ -10,8 +10,8 @@
 **C** [[ToString(size_t)|Decimal.ToString(size_t) 함수]]: 저장된 데이터를 문자열로 만들되 소수 부분은 지정된 범위까지만 나타냅니다.
 
 ## 연산자
-**O** [[같음(==)(const Object&)|Decimal.==(const Object&) 연산자]]: 현재 인스턴스와 다른 Object 인스턴스가 같으면 true, 다르면 false를 반환합니다. _[[System.Object|Object 클래스 (System)]]에서 상속됨_
-**O** [[다름(!=)(const Object&)|Decimal.!=(const Object&) 연산자]]: 같음 연산자와 정 반대의 값을 반환합니다. _[[System.Object|Object 클래스 (System)]]에서 상속됨_
+**O** [[같음(==)(const Object&)|Decimal.==(const Object&) 연산자]]: 현재 인스턴스와 다른 Object 인스턴스가 같으면 true, 다르면 false를 반환합니다. _[[System.Object|Object 클래스 (System)]]에서 상속됨_<br>
+**O** [[다름(!=)(const Object&)|Decimal.!=(const Object&) 연산자]]: 같음 연산자와 정 반대의 값을 반환합니다. _[[System.Object|Object 클래스 (System)]]에서 상속됨_<br>
 [[대입(=)(const Decimal&)|Decimal.=(const Decimal&) 연산자]]: 다른 인스턴스의 데이터를 이 인스턴스로 복사합니다.<br>
 [[대입(=)(Decimal&&)|Decimal.=(Decimal&&) 연산자]]: 다른 인스턴스의 데이터를 이 인스턴스로 복사합니다.<br>
 [[덧셈(+)(const Decimal&)|Decimal.+(const Decimal&) 연산자]]: 두 소수 클래스를 더합니다.<br>
