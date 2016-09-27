@@ -1,0 +1,37 @@
+수정 시간: 2016년 9월 27일 오후 5시<br><br>
+초 정밀 소수 클래스입니다.<br>
+**네임스페이스: [[CSClasses.KMC|CSClasses.KMC 네임스페이스]]**
+
+## 구문
+```class Decimal final : public Object```
+
+## 함수
+**C** [[ToString(void)|Decimal.ToString(void) 함수]]: 저장된 데이터를 문자열로 만듭니다.<br>
+**C** [[ToString(size_t)|Decimal.ToString(size_t) 함수]]: 저장된 데이터를 문자열로 만들되 소수 부분은 지정된 범위까지만 나타냅니다.
+
+## 연산자
+**O** [[같음(==)(const Object&)|Decimal.==(const Object&) 연산자]]: 현재 인스턴스와 다른 Object 인스턴스가 같으면 true, 다르면 false를 반환합니다. _[[System.Object|Object 클래스 (System)]]에서 상속됨_
+**O** [[다름(!=)(const Object&)|Decimal.!=(const Object&) 연산자]]: 같음 연산자와 정 반대의 값을 반환합니다. _[[System.Object|Object 클래스 (System)]]에서 상속됨_
+[[대입(=)(const Decimal&)|Decimal.=(const Decimal&) 연산자]]: 다른 인스턴스의 데이터를 이 인스턴스로 복사합니다.<br>
+[[대입(=)(Decimal&&)|Decimal.=(Decimal&&) 연산자]]: 다른 인스턴스의 데이터를 이 인스턴스로 복사합니다.<br>
+[[덧셈(+)(const Decimal&)|Decimal.+(const Decimal&) 연산자]]: 두 소수 클래스를 더합니다.<br>
+[[덧셈(+)(Decimal&&)|Decimal.+(Decimal&&) 연산자]]: 두 소수 클래스를 더합니다.<br>
+[[더하기(+=)(const Decimal&)|Decimal.+=(const Decimal&) 연산자]]: 두 소수 클래스를 더한 뒤 현재 인스턴스에 더한 결과를 저장합니다.<br>
+[[더하기(+=)(Decimal&&)|Decimal.+=(Decimal&&) 연산자]]: 두 소수 클래스를 더한 뒤 현재 인스턴스에 더한 결과를 저장합니다.<br>
+[[증가(++)(void)|Decimal.++(void) 연산자]]: 현재 인스턴스에 1을 더하고 현재 인스턴스를 반환합니다.<br>
+[[증가(++)(int)|Decimal.++(int) 연산자]]: 현재 인스턴스를 복사한 뒤 현재 인스턴스에 1을 더하고 복사한 인스턴스를 반환합니다.
+
+## 생성자
+[[Decimal(void)|Decimal.Decimal(void) 생성자]]: 값이 0.0인 새 인스턴스를 만듭니다.<br>
+[[Decimal(const String&)|Decimal.Decimal(const String&) 생성자]]: 문자열을 바탕으로 새 인스턴스를 만듭니다.<br>
+[[Decimal(Int64)|Decimal.Decimal(Int64) 생성자]]: 8바이트 정수를 바탕으로 새 인스턴스를 만듭니다.<br>
+[[Decimal(Int64, const String&)|Decimal.Decimal(Int64, const String&) 생성자]]: 8바이트 정수와 문자열을 바탕으로 새 인스턴스를 만듭니다.<br>
+[[Decimal(Double)|Decimal.Decimal(Double) 생성자]]: 8바이트 부동소수점을 바탕으로 새 인스턴스를 만듭니다.<br>
+[[Decimal(Decimal&&)|Decimal.Decimal(Decimal&&) 생성자]]: 다른 인스턴스를 바탕으로 새 인스턴스를 만듭니다. 복사 생성자입니다.<br>
+[[Decimal(const Decimal&)|Decimal.Decimal(const Decimal&) 생성자]]: 다른 인스턴스를 바탕으로 새 인스턴스를 만듭니다. 복사 생성자입니다.
+
+## 설명
+이 클래스는 ```std::vector<Byte>```를 기반으로 하는 초 정밀 소수 클래스입니다. 2개의 ```std::vector<Byte>```를 사용하며 정수 부분 저장용, 소수 부분 저장용으로 각각 1개씩입니다. 1개의 Byte에 2개의 자릿수가 저장됩니다. static(kmc7468)의 [Decimal](https://github.com/kmc7468/Decimal) 프로젝트를 옮겨오면서 개선한것 입니다. 속도는 보장할 수 없으나 정확성은 보장됩니다.
+
+## 버전 정보
+1.0.0 버전부터 사용 가능
