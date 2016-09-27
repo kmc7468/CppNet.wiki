@@ -31,7 +31,7 @@
 [[Decimal(const Decimal&)|Decimal.Decimal(const Decimal&) 생성자]]: 다른 인스턴스를 바탕으로 새 인스턴스를 만듭니다. 복사 생성자입니다.
 
 ## 설명
-이 클래스는 ```std::vector<Byte>```를 기반으로 하는 초 정밀 소수 클래스입니다. 2개의 ```std::vector<Byte>```를 사용하며 정수 부분 저장용, 소수 부분 저장용으로 각각 1개씩입니다. 1개의 Byte에 2개의 자릿수가 저장됩니다. static(kmc7468)의 [Decimal](https://github.com/kmc7468/Decimal) 프로젝트를 옮겨오면서 개선한것 입니다. 속도는 보장할 수 없으나 정확성은 보장됩니다.
+이 클래스는 ```std::vector<Byte>```를 기반으로 하는 초 정밀 소수 클래스입니다. static(kmc7468)의 [Decimal](https://github.com/kmc7468/Decimal) 프로젝트를 옮겨오면서 개선한것 입니다. 속도는 보장할 수 없으나 정확성은 보장됩니다.
 
 ## 버전 정보
 1.0.0 버전부터 사용 가능
