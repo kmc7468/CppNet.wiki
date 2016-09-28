@@ -1,4 +1,4 @@
-수정 시간: 2016년 9월 27일 오후 10시 30분<br><br>
+수정 시간: 2016년 9월 28일 오후 6시 18분<br><br>
 초 정밀 소수 클래스입니다.<br>
 **네임스페이스: [[CSClasses.KMC|CSClasses.KMC 네임스페이스]]**
 
@@ -8,6 +8,10 @@
 ## 함수
 **C** [[ToString(void)|Decimal.ToString(void) 함수]]: 저장된 데이터를 문자열로 만듭니다.<br>
 **C** [[ToString(size_t)|Decimal.ToString(size_t) 함수]]: 저장된 데이터를 문자열로 만들되 소수 부분은 지정된 범위까지만 나타냅니다.
+**S** [[Parse(const String&)|Decimal.Parse(const String&) 함수]]: 문자열을 파싱하여 인스턴스를 만들어 반환합니다.<br>
+**S** [[Parse(Int64)|Decimal.Parse(Int64) 함수]]: 8바이트 정수를 이용해 인스턴스를 만들어 반환합니다.<br>
+**S** [[Parse(Int64, const String&)|Decimal.Parse(Int64, const String&)]]: 8바이트 정수와 문자열을 이용해 인스턴스를 만들어 반환합니다.<br>
+**S** [[Parse(Double)|Decimal.Parse(Double) 함수]]: 8바이트 부동소수점을 이용해 인스턴스를 만들어 반환합니다.
 
 ## 연산자
 **O** [[같음(==)(const Object&)|Decimal.==(const Object&) 연산자]]: 현재 인스턴스와 다른 Object 인스턴스가 같으면 true, 다르면 false를 반환합니다. _[[System.Object|Object 클래스 (System)]]에서 상속됨_<br>
