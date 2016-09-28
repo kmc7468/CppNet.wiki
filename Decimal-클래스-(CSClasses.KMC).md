@@ -7,7 +7,7 @@
 
 ## 함수
 **C** [[ToString(void)|Decimal.ToString(void) 함수]]: 저장된 데이터를 문자열로 만듭니다.<br>
-**C** [[ToString(size_t)|Decimal.ToString(size_t) 함수]]: 저장된 데이터를 문자열로 만들되 소수 부분은 지정된 범위까지만 나타냅니다.
+**C** [[ToString(size_t)|Decimal.ToString(size_t) 함수]]: 저장된 데이터를 문자열로 만들되 소수 부분은 지정된 범위까지만 나타냅니다.<br>
 **S** [[Parse(const String&)|Decimal.Parse(const String&) 함수]]: 문자열을 파싱하여 인스턴스를 만들어 반환합니다.<br>
 **S** [[Parse(Int64)|Decimal.Parse(Int64) 함수]]: 8바이트 정수를 이용해 인스턴스를 만들어 반환합니다.<br>
 **S** [[Parse(Int64, const String&)|Decimal.Parse(Int64, const String&)]]: 8바이트 정수와 문자열을 이용해 인스턴스를 만들어 반환합니다.<br>
