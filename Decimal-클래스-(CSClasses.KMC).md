@@ -6,8 +6,8 @@
 ```class Decimal final : public Object```
 
 ## 함수
-**C** [[ToString(void)|Decimal.ToString(void) 함수]]: 저장된 데이터를 문자열로 만듭니다.<br>
-**C** [[ToString(size_t)|Decimal.ToString(size_t) 함수]]: 저장된 데이터를 문자열로 만들되 소수 부분은 지정된 범위까지만 나타냅니다.<br>
+[[ToString(void)|Decimal.ToString(void) 함수]]: 저장된 데이터를 문자열로 만듭니다.<br>
+[[ToString(size_t)|Decimal.ToString(size_t) 함수]]: 저장된 데이터를 문자열로 만들되 소수 부분은 지정된 범위까지만 나타냅니다.<br>
 **S** [[Parse(const String&)|Decimal.Parse(const String&) 함수]]: 문자열을 파싱하여 인스턴스를 만들어 반환합니다.<br>
 **S** [[Parse(Int64)|Decimal.Parse(Int64) 함수]]: 8바이트 정수를 이용해 인스턴스를 만들어 반환합니다.<br>
 **S** [[Parse(Int64, const String&)|Decimal.Parse(Int64, const String&)]]: 8바이트 정수와 문자열을 이용해 인스턴스를 만들어 반환합니다.<br>
@@ -16,14 +16,23 @@
 ## 연산자
 **O** [[같음(==)(const Object&)|Decimal.==(const Object&) 연산자]]: 현재 인스턴스와 다른 Object 인스턴스가 같으면 true, 다르면 false를 반환합니다. _[[System.Object|Object 클래스 (System)]]에서 상속됨_<br>
 **O** [[다름(!=)(const Object&)|Decimal.!=(const Object&) 연산자]]: 같음 연산자와 정 반대의 값을 반환합니다. _[[System.Object|Object 클래스 (System)]]에서 상속됨_<br>
+[[큼(&gt;)(const Decimal&)|Decimal.&gt;(const Decimal&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 크면 true를 반환합니다.<br>
+[[큼(&gt;)(Decimal&&)|Decimal.&gt;(Decimal&&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 크면 true를 반환합니다.<br>
+[[크거나 같음(&gt;=)(const Decimal&)|Decimal.&gt;=(const Decimal&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 크거나 같으면 true를 반환합니다.<br>
+[[크거나 같음(&gt;=)(Decimal&&)|Decimal.&gt;=(Decimal&&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 크거나 같으면 true를 반환합니다.<br>
+[[작음(&lt;)(const Decimal&)|Decimal.&lt;(const Decimal&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 작으면 true를 반환합니다.<br>
+[[작음(&lt;)(Decimal&&)|Decimal.&lt;(Decimal&&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 작으면 true를 반환합니다.<br>
+[[작거나 같음(&lt;=)(const Decimal&)|Decimal.&lt;=(const Decimal&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 작거나 같으면 true를 반환합니다.<br>
+[[작거나 같음(&lt;=)(Decimal&&)|Decimal.&lt;=(Decimal&&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 작거나 같으면 true를 반환합니다.<br>
 [[대입(=)(const Decimal&)|Decimal.=(const Decimal&) 연산자]]: 다른 인스턴스의 데이터를 이 인스턴스로 복사합니다.<br>
 [[대입(=)(Decimal&&)|Decimal.=(Decimal&&) 연산자]]: 다른 인스턴스의 데이터를 이 인스턴스로 복사합니다.<br>
-**C** [[덧셈(+)(const Decimal&)|Decimal.+(const Decimal&) 연산자]]: 두 소수 클래스를 더합니다.<br>
-**C** [[덧셈(+)(Decimal&&)|Decimal.+(Decimal&&) 연산자]]: 두 소수 클래스를 더합니다.<br>
+**C** [[덧셈(+)(const Decimal&)|Decimal.+(const Decimal&) 연산자]]: 현재 인스턴스의 값에서 다른 인스턴스의 값을 더한 후 결과가 담긴 인스턴스를 반환합니다.<br>
+**C** [[덧셈(+)(Decimal&&)|Decimal.+(Decimal&&) 연산자]]: 현재 인스턴스의 값에서 다른 인스턴스의 값을 더한 후 결과가 담긴 인스턴스를 반환합니다.<br>
 [[더하기(+=)(const Decimal&)|Decimal.+=(const Decimal&) 연산자]]: 두 소수 클래스를 더한 뒤 현재 인스턴스에 더한 결과를 저장합니다.<br>
 [[더하기(+=)(Decimal&&)|Decimal.+=(Decimal&&) 연산자]]: 두 소수 클래스를 더한 뒤 현재 인스턴스에 더한 결과를 저장합니다.<br>
 [[증가(++)(void)|Decimal.++(void) 연산자]]: 현재 인스턴스에 1을 더하고 현재 인스턴스를 반환합니다.<br>
-[[증가(++)(int)|Decimal.++(int) 연산자]]: 현재 인스턴스를 복사한 뒤 현재 인스턴스에 1을 더하고 복사한 인스턴스를 반환합니다.
+[[증가(++)(int)|Decimal.++(int) 연산자]]: 현재 인스턴스를 복사한 뒤 현재 인스턴스에 1을 더하고 복사한 인스턴스를 반환합니다.<br>
+**C** [[뺄셈(-)(const Decimal&)|Decimal.-(const Decimal&) 연산자]]: 현재 인스턴스의 값에서 다른 인스턴스의 값을 뺀 후 결과가 담긴 인스턴스를 반환합니다.
 
 ## 생성자
 [[Decimal(void)|Decimal.Decimal(void) 생성자]]: 값이 0.0인 새 인스턴스를 만듭니다.<br>
