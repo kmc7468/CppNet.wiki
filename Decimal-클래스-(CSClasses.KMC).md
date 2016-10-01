@@ -1,6 +1,6 @@
 수정 시간: 2016년 9월 28일 오후 6시 18분<br><br>
 초 정밀 소수 클래스입니다.<br>
-**네임스페이스: [[CSClasses.KMC|CSClasses.KMC 네임스페이스]]**
+**네임스페이스: [[CppNet.KMC|CppNet.KMC 네임스페이스]]**
 
 ## 구문
 ```class Decimal final : public Object```
