@@ -6,8 +6,8 @@
 ```class Decimal final : public Object```
 
 ## 함수
-[[ToString(void)|Decimal.ToString(void) 함수]]: 저장된 데이터를 문자열로 만듭니다.<br>
-[[ToString(size_t)|Decimal.ToString(size_t) 함수]]: 저장된 데이터를 문자열로 만들되 소수 부분은 지정된 범위까지만 나타냅니다.<br>
+**C** [[ToString(void)|Decimal.ToString(void) 함수]]: 저장된 데이터를 문자열로 만듭니다.<br>
+**C** [[ToString(size_t)|Decimal.ToString(size_t) 함수]]: 저장된 데이터를 문자열로 만들되 소수 부분은 지정된 범위까지만 나타냅니다.<br>
 **S** [[Parse(const String&)|Decimal.Parse(const String&) 함수]]: 문자열을 파싱하여 인스턴스를 만들어 반환합니다.<br>
 **S** [[Parse(Int64)|Decimal.Parse(Int64) 함수]]: 8바이트 정수를 이용해 인스턴스를 만들어 반환합니다.<br>
 **S** [[Parse(Int64, const String&)|Decimal.Parse(Int64, const String&)]]: 8바이트 정수와 문자열을 이용해 인스턴스를 만들어 반환합니다.<br>
@@ -33,6 +33,10 @@
 **M** [[증가(++)(void)|Decimal.++(void) 연산자]]: 현재 인스턴스에 1을 더하고 현재 인스턴스를 반환합니다.<br>
 **M** [[증가(++)(int)|Decimal.++(int) 연산자]]: 현재 인스턴스를 복사한 뒤 현재 인스턴스에 1을 더하고 복사한 인스턴스를 반환합니다.<br>
 **C M** [[뺄셈(-)(const Decimal&)|Decimal.-(const Decimal&) 연산자]]: 현재 인스턴스의 값에서 다른 인스턴스의 값을 뺀 후 결과가 담긴 인스턴스를 반환합니다.
+
+## 필드
+**S** [[PI|Decimal.PI 필드]]: 원주율을 소수점 아래 9098째 자리까지 나타냅니다.<br>
+**S** [[E|Decimal.E 필드]]: 자연 상수를 소수점 아래 10000번 자리까지 나타냅니다.
 
 ## 생성자
 [[Decimal(void)|Decimal.Decimal(void) 생성자]]: 값이 0.0인 새 인스턴스를 만듭니다.<br>
