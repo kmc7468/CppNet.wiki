@@ -20,4 +20,4 @@ LittleEndian은 최상위 비트가 최상위 메모리에 있으며 BigEndian�
 **Big Endian:** 12 34 56
 
 ## 버전 정보
-1.0.0 버전부터 사용 가능
+1.0.0 Alpha 버전부터 사용 가능
