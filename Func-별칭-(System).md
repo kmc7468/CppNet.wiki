@@ -9,4 +9,4 @@ using Func = std::function<TResult(Args...)>;
 ```
 
 ## 버전 정보
-1.0.0 버전부터 사용 가능
+1.0.0 Alpha 버전부터 사용 가능
