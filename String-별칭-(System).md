@@ -10,4 +10,4 @@ String은 std::string의 별칭이며 std::string은 char 배열을 기반으로
 또한 조만간 String은 std::string의 별칭이 아닌 자체 클래스로 구현될 예정입니다.
 
 ## 버전 정보
-1.0.0 버전부터 사용 가능
+1.0.0 Alpha 버전부터 사용 가능
