@@ -23,4 +23,4 @@ CSClasses가 직접 만든 모든 인터페이스와 클래스, 구조체의 부
 [[Object(const Object&)|Object.Object(const Object&) 생성자]]: 기존 Object 인스턴스를 복사합니다. 얕은 복사임으로 메모리 중복 참조가 발생할 수 있습니다.
 
 ## 버전 정보
-1.0.0 버전부터 사용 가능
+1.0.0 Alpha 버전부터 사용 가능
