@@ -8,4 +8,4 @@ CppNet 네임스페이스는 .Net framework에 없는 CppNet 만의 독자적인
 [[Unicode|Unicode 클래스 (CppNet)]]: 유니코드 지원을 위한 추상 클래스입니다.
 
 ## 버전 정보
-1.0.0 버전부터 사용 가능
+1.0.0 Alpha 버전부터 사용 가능
