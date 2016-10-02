@@ -2,6 +2,10 @@
 초 정밀 실수 클래스입니다.<br>
 **네임스페이스: [[CppNet.KMC|CppNet.KMC 네임스페이스]]**
 
+## 상속 계층 구조
+- [[System.Object|Object 클래스 (System)]]
+  - CppNet.KMC.Decimal
+
 ## 구문
 ```class Decimal final : public Object```
 
