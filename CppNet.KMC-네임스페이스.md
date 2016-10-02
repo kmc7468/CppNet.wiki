@@ -6,7 +6,7 @@ static(kmc7468)이 개발한 기능들을 포함하고 있습니다.
   - CppNet.KMC
 
 ## 클래스
-[[Decimal|Decimal 클래스 (CppNet.KMC)]]: 초 정밀 소수 클래스입니다.<br>
+[[Decimal|Decimal 클래스 (CppNet.KMC)]]: 초 정밀 실수 클래스입니다.<br>
 **T** [[Fraction|Fraction 클래스 (CppNet.KMC)]]: 분수 처리를 위한 클래스입니다.
 
 ## 별칭
