@@ -1,5 +1,5 @@
-수정 시간: 2016년 10월 1일 오후 9시 10분<br><br>
-초 정밀 소수 클래스입니다.<br>
+수정 시간: 2016년 10월 2일 오후 5시 54분<br><br>
+초 정밀 실수 클래스입니다.<br>
 **네임스페이스: [[CppNet.KMC|CppNet.KMC 네임스페이스]]**
 
 ## 구문
@@ -7,7 +7,7 @@
 
 ## 함수
 **C** [[ToString(void)|Decimal.ToString(void) 함수]]: 저장된 데이터를 문자열로 만듭니다.<br>
-**C** [[ToString(size_t)|Decimal.ToString(size_t) 함수]]: 저장된 데이터를 문자열로 만들되 소수 부분은 지정된 범위까지만 나타냅니다.<br>
+**C** [[ToString(size_t)|Decimal.ToString(size_t) 함수]]: 저장된 데이터를 문자열로 만들되 실수 부분은 지정된 범위까지만 나타냅니다.<br>
 **S** [[Parse(const String&)|Decimal.Parse(const String&) 함수]]: 문자열을 파싱하여 인스턴스를 만들어 반환합니다.<br>
 **S** [[Parse(Int64)|Decimal.Parse(Int64) 함수]]: 8바이트 정수를 이용해 인스턴스를 만들어 반환합니다.<br>
 **S** [[Parse(Int64, const String&)|Decimal.Parse(Int64, const String&)]]: 8바이트 정수와 문자열을 이용해 인스턴스를 만들어 반환합니다.<br>
@@ -28,8 +28,8 @@
 [[대입(=)(Decimal&&)|Decimal.=(Decimal&&) 연산자]]: 다른 인스턴스의 데이터를 이 인스턴스로 복사합니다.<br>
 **C M** [[덧셈(+)(const Decimal&)|Decimal.+(const Decimal&) 연산자]]: 현재 인스턴스의 값에서 다른 인스턴스의 값을 더한 후 결과가 담긴 인스턴스를 반환합니다.<br>
 **C M** [[덧셈(+)(Decimal&&)|Decimal.+(Decimal&&) 연산자]]: 현재 인스턴스의 값에서 다른 인스턴스의 값을 더한 후 결과가 담긴 인스턴스를 반환합니다.<br>
-**M** [[더하기(+=)(const Decimal&)|Decimal.+=(const Decimal&) 연산자]]: 두 소수 클래스를 더한 뒤 현재 인스턴스에 더한 결과를 저장합니다.<br>
-**M** [[더하기(+=)(Decimal&&)|Decimal.+=(Decimal&&) 연산자]]: 두 소수 클래스를 더한 뒤 현재 인스턴스에 더한 결과를 저장합니다.<br>
+**M** [[더하기(+=)(const Decimal&)|Decimal.+=(const Decimal&) 연산자]]: 두 실수 클래스를 더한 뒤 현재 인스턴스에 더한 결과를 저장합니다.<br>
+**M** [[더하기(+=)(Decimal&&)|Decimal.+=(Decimal&&) 연산자]]: 두 실수 클래스를 더한 뒤 현재 인스턴스에 더한 결과를 저장합니다.<br>
 **M** [[증가(++)(void)|Decimal.++(void) 연산자]]: 현재 인스턴스에 1을 더하고 현재 인스턴스를 반환합니다.<br>
 **M** [[증가(++)(int)|Decimal.++(int) 연산자]]: 현재 인스턴스를 복사한 뒤 현재 인스턴스에 1을 더하고 복사한 인스턴스를 반환합니다.<br>
 **C M** [[뺄셈(-)(const Decimal&)|Decimal.-(const Decimal&) 연산자]]: 현재 인스턴스의 값에서 다른 인스턴스의 값을 뺀 후 결과가 담긴 인스턴스를 반환합니다.
@@ -48,7 +48,7 @@
 [[Decimal(const Decimal&)|Decimal.Decimal(const Decimal&) 생성자]]: 다른 인스턴스를 바탕으로 새 인스턴스를 만듭니다. 복사 생성자입니다.
 
 ## 설명
-이 클래스는 10진수를 기반으로 하는 초 정밀 소수 클래스입니다. static(kmc7468)의 [Decimal](https://github.com/kmc7468/Decimal) 프로젝트를 옮겨오면서 개선한것 입니다. 속도 및 최적화는 보장할 수 없으나 정확성은 보장됩니다.
+이 클래스는 10진수를 기반으로 하는 초 정밀 실수 클래스입니다. static(kmc7468)의 [Decimal](https://github.com/kmc7468/Decimal) 프로젝트를 옮겨오면서 개선한것 입니다. 속도 및 최적화는 보장할 수 없으나 정확성은 보장됩니다.
 
 ### 사용시 경고
 연산자를 호출할때 현재 인스턴스가 할당 받은 메모리의 약 2배-3배 정도가 추가로 필요합니다. 연산이 완료되면 메모리는 자동으로 해제됩니다.
