@@ -1,4 +1,4 @@
-수정 시간: 2016년 10월 1일 오후 9시 26분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 2일 오후 4시 6분 (UTC+9)<br><br>
 System 네임스페이스에는 기본적인 클래스나 인터페이스 등이 포함되어 있습니다.
 
 ## 클래스
@@ -39,6 +39,7 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[Single|Single 별칭 (System)]]: `float`의 별칭입니다.<br>
 [[String|String 별칭 (System)]]: `std::string`의 별칭입니다.<br>
 **T** [[Tuple|Tuple 별칭 (System)]]: `std::tuple`의 별칭입니다.<br>
+[[Type|Type 별칭 (System)]]: `std::type_info`의 별칭입니다.<br>
 [[UInt16|UInt16 별칭 (System)]]: `std::uint16_t`의 별칭입니다.<br>
 [[UInt32|UInt32 별칭 (System)]]: `std::uint32_t`의 별칭입니다.<br>
 [[UInt64|UInt64 별칭 (System)]]: `std::uint64_t`의 별칭입니다.
