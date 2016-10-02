@@ -2,6 +2,11 @@
 분수 처리를 위한 클래스입니다.<br>
 **네임스페이스: [[CppNet.KMC|CppNet.KMC 네임스페이스]]**
 
+## 상속 계층 구조
+- [[System.Object|Object 클래스 (System)]]
+  - [[System.ICloneable|ICloneable 인터페이스 (System)]]
+    - CppNet.KMC.Fraction
+
 ## 구문
 ```
 template<typename integer>
