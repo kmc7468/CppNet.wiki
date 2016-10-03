@@ -1,7 +1,14 @@
-수정 시간: 2016년 10월 2일 오후 4시 6분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 3일 오후 10시 24분 (UTC+9)<br><br>
 System 네임스페이스에는 기본적인 클래스나 인터페이스 등이 포함되어 있습니다.
 
+## 하위 네임스페이스
+[[Collections|System.Collections 네임스페이스]]: 컨테이너와 관련된 인터페이스가 포함되어 있습니다.<br>
+[[Drawing|System.Drawing 네임스페이스]]: 드로우(Draw)와 관련된 클래스가 포함되어 있습니다.<br>
+[[Globalization|System.Globalization 네임스페이스]]: 세계화를 위한 클래스, 열거형 등이 포함되어 있습니다.<br>
+[[Windows|System.Windows 네임스페이스]]: Windows 전용 기능들이 준비되어 있습니다. WIN32 정의가 있어야 사용할 수 있습니다.
+
 ## 클래스
+[[ArgumentException|ArgumentException 클래스 (System)]]: 인자가 잘못 되었을때 발생합니다.<br>
 [[BitConverter|BitConverter 클래스 (System)]]: 기본 데이터 형식 및 바이트 배열을 변환할 수 있는 함수들을 제공합니다.<br>
 [[Console|Console 클래스 (System)]]: 콘솔 응용 프로그램을 위한 콘솔 관련 함수들을 제공합니다.<br>
 [[Convert|Convert 클래스 (System)]]: 기본 데이터 형식을 다른 데이터 형식으로 변환합니다.<br>
