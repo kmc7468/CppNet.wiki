@@ -5,6 +5,9 @@
 - [[System|System 네임스페이스]]
   - System.Collections
 
+## 하위 네임스페이스
+[[Generic|System.Collections.Generic 네임스페이스]]: 컨테이너와 관련된 템플릿 클래스, 템플릿 인터페이스 등을 제공합니다.
+
 ## 인터페이스
 [[ICollection|ICollection 인터페이스 (System.Collections)]]<br>
 [[IEnumerable|IEnumerable 인터페이스 (System.Collections)]]<br>
