@@ -40,7 +40,18 @@
 
 ## 필드
 **S** [[PI|Decimal.PI 필드]]: 원주율을 소수점 아래 20번째 자리까지 나타냅니다.<br>
-**S** [[E|Decimal.E 필드]]: 자연 상수를 소수점 아래 20번째 자리까지 나타냅니다.
+**S** [[E|Decimal.E 필드]]: 자연 상수를 소수점 아래 20번째 자리까지 나타냅니다.<br>
+**S** [[Zero|Decimal.Zero 필드]]: 0입니다.<br>
+**S** [[One|Decimal.One 필드]]: 1입니다.<br>
+**S** [[Two|Decimal.Two 필드]]: 2입니다.<br>
+**S** [[Three|Decimal.Three 필드]]: 3입니다.<br>
+**S** [[Four|Decimal.Four 필드]]: 4입니다.<br>
+**S** [[Five|Decimal.Five 필드]]: 5입니다.<br>
+**S** [[Six|Decimal.Six 필드]]: 6입니다.<br>
+**S** [[Seven|Decimal.Seven 필드]]: 7입니다.<br>
+**S** [[Eight|Decimal.Eight 필드]]: 8입니다.<br>
+**S** [[Nine|Decimal.Nine 필드]]: 9입니다.<br>
+**S** [[Ten|Decimal.Ten 필드]]: 10입니다.
 
 ## 생성자
 [[Decimal(void)|Decimal.Decimal(void) 생성자]]: 값이 0.0인 새 인스턴스를 만듭니다.<br>
