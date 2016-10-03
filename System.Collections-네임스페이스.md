@@ -1,0 +1,14 @@
+수정 시간: 2016년 10월 3일 오후 10시 27분 (UTC+9)<br><br>
+컨테이너와 관련된 인터페이스가 포함되어 있습니다.
+
+## 네임스페이스 계층도
+- [[System|System 네임스페이스]]
+  - System.Collections
+
+## 인터페이스
+[[ICollection|ICollection 인터페이스 (System.Collections)]]<br>
+[[IEnumerable|IEnumerable 인터페이스 (System.Collections)]]<br>
+[[IEnumerator|IEnumerator 인터페이스 (System.Collections)]]
+
+## 버전 정보
+1.0.0 Alpha 버전부터 사용 가능
