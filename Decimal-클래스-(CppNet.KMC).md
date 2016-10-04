@@ -1,4 +1,4 @@
-수정 시간: 2016년 10월 3일 오후 11시 40분<br><br>
+수정 시간: 2016년 10월 4일 오전 10시 20분<br><br>
 초 정밀 실수 클래스입니다.<br>
 **네임스페이스: [[CppNet.KMC|CppNet.KMC 네임스페이스]]**
 
@@ -21,22 +21,21 @@
 **O** [[같음(==)(const Object&)|Decimal.==(const Object&) 연산자]]: 현재 인스턴스와 다른 Object 인스턴스가 같으면 true, 다르면 false를 반환합니다. _[[System.Object|Object 클래스 (System)]]에서 상속됨_<br>
 **O** [[다름(!=)(const Object&)|Decimal.!=(const Object&) 연산자]]: 같음 연산자와 정 반대의 값을 반환합니다. _[[System.Object|Object 클래스 (System)]]에서 상속됨_<br>
 [[큼(&gt;)(const Decimal&)|Decimal.&gt;(const Decimal&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 크면 true를 반환합니다.<br>
-[[큼(&gt;)(Decimal&&)|Decimal.&gt;(Decimal&&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 크면 true를 반환합니다.<br>
 [[크거나 같음(&gt;=)(const Decimal&)|Decimal.&gt;=(const Decimal&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 크거나 같으면 true를 반환합니다.<br>
-[[크거나 같음(&gt;=)(Decimal&&)|Decimal.&gt;=(Decimal&&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 크거나 같으면 true를 반환합니다.<br>
 [[작음(&lt;)(const Decimal&)|Decimal.&lt;(const Decimal&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 작으면 true를 반환합니다.<br>
-[[작음(&lt;)(Decimal&&)|Decimal.&lt;(Decimal&&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 작으면 true를 반환합니다.<br>
 [[작거나 같음(&lt;=)(const Decimal&)|Decimal.&lt;=(const Decimal&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 작거나 같으면 true를 반환합니다.<br>
-[[작거나 같음(&lt;=)(Decimal&&)|Decimal.&lt;=(Decimal&&) 연산자]]: 현재 인스턴스와 다른 인스턴스의 값을 비교해서 현재 인스턴스가 더 작거나 같으면 true를 반환합니다.<br>
 [[대입(=)(const Decimal&)|Decimal.=(const Decimal&) 연산자]]: 다른 인스턴스의 데이터를 이 인스턴스로 복사합니다.<br>
 [[대입(=)(Decimal&&)|Decimal.=(Decimal&&) 연산자]]: 다른 인스턴스의 데이터를 이 인스턴스로 복사합니다.<br>
 **C M** [[덧셈(+)(const Decimal&)|Decimal.+(const Decimal&) 연산자]]: 현재 인스턴스의 값에서 다른 인스턴스의 값을 더한 후 결과가 담긴 인스턴스를 반환합니다.<br>
-**C M** [[덧셈(+)(Decimal&&)|Decimal.+(Decimal&&) 연산자]]: 현재 인스턴스의 값에서 다른 인스턴스의 값을 더한 후 결과가 담긴 인스턴스를 반환합니다.<br>
 **M** [[더하기(+=)(const Decimal&)|Decimal.+=(const Decimal&) 연산자]]: 두 실수 클래스를 더한 뒤 현재 인스턴스에 더한 결과를 저장합니다.<br>
-**M** [[더하기(+=)(Decimal&&)|Decimal.+=(Decimal&&) 연산자]]: 두 실수 클래스를 더한 뒤 현재 인스턴스에 더한 결과를 저장합니다.<br>
 **M** [[증가(++)(void)|Decimal.++(void) 연산자]]: 현재 인스턴스에 1을 더하고 현재 인스턴스를 반환합니다.<br>
 **M** [[증가(++)(int)|Decimal.++(int) 연산자]]: 현재 인스턴스를 복사한 뒤 현재 인스턴스에 1을 더하고 복사한 인스턴스를 반환합니다.<br>
-**C M** [[뺄셈(-)(const Decimal&)|Decimal.-(const Decimal&) 연산자]]: 현재 인스턴스의 값에서 다른 인스턴스의 값을 뺀 후 결과가 담긴 인스턴스를 반환합니다.
+**C M** [[뺄셈(-)(const Decimal&)|Decimal.-(const Decimal&) 연산자]]: 현재 인스턴스의 값에서 다른 인스턴스의 값을 뺀 후 결과가 담긴 인스턴스를 반환합니다.<br>
+**M** [[빼기(-=)(const Decimal&)|Decimal.-=(const Decimal&) 연산자]]: 두 실수 클래스를 뺀 뒤 현재 인스턴스에 뺀 결과를 저장합니다.<br>
+**M** [[감소(--)(void)|Decimal.--(void) 연산자]]: 현재 인스턴스에서 1을 뺀 뒤 현재 인스턴스를 반환합니다.<br>
+**M** [[감소(--)(int)|Decimal.--(int) 연산자]]: 현재 인스턴스에서 1을 빼고 1을 빼기 전 인스턴스를 반환합니다.<br>
+**C M** [[곱셈(*)(const Decimal&)|Decimal.*(const Decimal&) 연산자]]: 현재 인스턴스의 값에 다른 인스턴스의 값을 곱한 후 결과가 담긴 인스턴스를 반환합니다.<br>
+**M** [[곱하기(*=)(const Decimal&)|Decimal.*=(const Decimal&) 연산자]]: 두 실수 클래스를 곱한 뒤 현재 클래스에 곱한 결과를 저장합니다.
 
 ## 필드
 **S** [[PI|Decimal.PI 필드]]: 원주율을 소수점 아래 20번째 자리까지 나타냅니다.<br>
