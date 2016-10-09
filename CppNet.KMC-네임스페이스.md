@@ -7,7 +7,8 @@ static(kmc7468)이 개발한 기능들을 포함하고 있습니다.
 
 ## 클래스
 [[Decimal|Decimal 클래스 (CppNet.KMC)]]: 초 정밀 실수 클래스입니다.<br>
-**T** [[Fraction|Fraction 클래스 (CppNet.KMC)]]: 분수 처리를 위한 클래스입니다.
+**T** [[Fraction|Fraction 클래스 (CppNet.KMC)]]: 분수 처리를 위한 클래스입니다.<br>
+[[Integer|Integer 클래스 (CppNet.KMC)]]: 매우 큰 정수를 처리하기 위한 클래스입니다.
 
 ## 별칭
 [[Fraction8|Fraction8 별칭 (CppNet.KMC]]: ```Fraction<Byte>```의 별칭입니다.<br>
