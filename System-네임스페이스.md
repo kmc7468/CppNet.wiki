@@ -1,4 +1,4 @@
-수정 시간: 2016년 10월 9일 오후 11시 10분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 9일 오후 11시 16분 (UTC+9)<br><br>
 System 네임스페이스에는 기본적인 클래스나 인터페이스 등이 포함되어 있습니다.
 
 ## 하위 네임스페이스
@@ -24,6 +24,7 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[NotImplementedException|NotImplementedException 클래스 (System)]]: 함수 등이 구현되지 않았을때 발생하는 오류입니다.<br>
 [[Object|Object 클래스 (System)]]: CSClasses가 직접 만든 모든 인터페이스와 클래스, 구조체의 부모 클래스입니다.<br>
 [[Random|Random 클래스 (System)]]: 난수를 생성합니다.<br>
+[[SystemException|SystemException 클래스 (System)]]: 시스템과 관련된 런타임 오류입니다.<br>
 [[TimeSpan|TimeSpan 클래스 (System)]]: 시간 간격을 나타냅니다.<br>
 [[Version|Version 클래스 (System)]]: 버전 정보입니다.
 
