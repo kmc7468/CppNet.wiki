@@ -2,7 +2,7 @@
 현재 인스턴스를 다른 타입으로 형 변환을 합니다.
 
 ## 구문
-```#define _as(from, to_type) as<to_type>(from)
+```#define _as(from, to_type) as<to_type>(from)```
 
 ## 버전 정보
 1.0.0 Alpha 버전부터 사용 가능
