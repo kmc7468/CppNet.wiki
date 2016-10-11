@@ -4,7 +4,7 @@
 ## 구문
 ```
 template<typename T, typename U>
-Boolean is(U&& u);
+Boolean is(U&& u)
 ```
 
 ## 설명
