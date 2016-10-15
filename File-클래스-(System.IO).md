@@ -1,4 +1,4 @@
-수정 시간: 2016년 10월 11일 오후 5시 40분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 15일 오후 9시 45분 (UTC+9)<br><br>
 파일과 관련된 기능들을 제공합니다.<br>
 **네임스페이스: [[System.IO|System.IO 네임스페이스]]**
 
@@ -11,9 +11,10 @@
 
 ## 함수
 [[Copy(const String&, const String&)|File.Copy(const String&, const String&) 함수]]: 파일을 원하는 위치로 복사합니다.<br>
+[[Copy(const String&, const String&, Boolean)|File.Copy(const String&, const String&, Boolean) 함수]]: 파일을 원하는 위치로 복사합니다.<br>
 [[Delete(const String&)|File.Delete(const String&) 함수]]: 파일을 삭제합니다.<br>
 [[Exists(const String&)|File.Exists(const String&) 함수]]: 파일이 존재하는지 확인합니다.<br>
-[[Rename(const String&)|File.Rename(const String&) 함수]]: 파일의 이름을 바꿉니다.
+[[Move(const String&, const String&)|File.Move(const String&, const String&) 함수]]: 파일을 이동시킵니다.<br>
 
 ## 버전 정보
 1.0.0 Alpha 버전부터 사용 가능
