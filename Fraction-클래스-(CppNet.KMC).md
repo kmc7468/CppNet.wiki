@@ -1,4 +1,4 @@
-수정 시간: 2016년 10월 2일 오후 3시 8분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 15일 오후 5시 23분 (UTC+9)<br><br>
 분수 처리를 위한 클래스입니다.<br>
 **네임스페이스: [[CppNet.KMC|CppNet.KMC 네임스페이스]]**
 
@@ -10,7 +10,7 @@
 ## 구문
 ```
 template<typename integer>
-class Fraction : public virtual Object, public ICloneable
+class Fraction : public Object, public ICloneable
 ```
 
 ## 함수
