@@ -3,6 +3,7 @@
 
 ## 구문
 ```
+#define props(type, name, getter, setter, start) \
 class{\
 private:\
 type value = start;\
