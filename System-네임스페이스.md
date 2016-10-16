@@ -1,4 +1,4 @@
-수정 시간: 2016년 10월 9일 오후 11시 16분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 16일 오후 9시 18분 (UTC+9)<br><br>
 System 네임스페이스에는 기본적인 클래스나 인터페이스 등이 포함되어 있습니다.
 
 ## 하위 네임스페이스
@@ -6,6 +6,8 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[Drawing|System.Drawing 네임스페이스]]: 드로우(Draw)와 관련된 클래스가 포함되어 있습니다.<br>
 [[Globalization|System.Globalization 네임스페이스]]: 세계화를 위한 클래스, 열거형 등이 포함되어 있습니다.<br>
 [[IO|System.IO 네임스페이스]]: 파일 입출력과 관련된 기능들이 포함되어 있습니다.<br>
+[[Runtime|System.Runtime 네임스페이스]]: 런타임과 관련된 기능들이 포함되어 있습니다.<br>
+[[Threading|System.Threading 네임스페이스]]: 쓰레드와 관련된 기능들이 포함되어 있습니다.<br>
 [[Windows|System.Windows 네임스페이스]]: Windows 전용 기능들이 준비되어 있습니다. WIN32 정의가 있어야 사용할 수 있습니다.
 
 ## 클래스
@@ -18,6 +20,8 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[DoubleT|DoubleT 클래스 (System)]]: Double 별칭을 기반으로 둔 확장 8바이트 실수입니다.<br>
 [[Exception|Exception 클래스 (System)]]: 런타임시 발생하는 오류입니다.<br>
 [[FormatException|FormatException 클래스 (System)]]: 포맷 또는 구성이 잘못되어 발생하는 오류입니다.<br>
+[[Guid|Guid 클래스 (System)]]: Guid와 관련된 기능들을 제공합니다.<br>
+[[IntPtr|IntPtr 클래스 (System)]]: 포인터입니다.<br>
 [[InvalidCastException|InvalidCastException 클래스 (System)]]: 잘못된 형변환으로 인해 발생하는 오류입니다.<br>
 [[InvalidOperationException|InvalidOperationException 클래스 (System)]]: 함수 호출이 유효하지 않을때 발생하는 오류입니다.<br>
 [[Math|Math 클래스 (System)]]: 수학과 관련된 함수와 상수 등이 제공됩니다.<br>
@@ -29,6 +33,7 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[Version|Version 클래스 (System)]]: 버전 정보입니다.
 
 ## 인터페이스
+[[IAsyncResult|IAsyncResult 인터페이스 (System)]]: 비동기 작업의 결과입니다.<br>
 [[ICloneable|ICloneable 인터페이스 (System)]]: 인스턴스의 복사를 위한 추상 함수를 제공합니다.<br>
 [[IComparable<T>|IComparable<T> 인터페이스 (System)]]: 인스턴스의 비교를 위한 추상 함수를 제공합니다.<br>
 [[IConvertible|IConvertible 인터페이스 (System)]]: 다른 데이터 형식으로 변환하는 추상 함수들을 제공합니다.<br>
@@ -37,6 +42,7 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[IFormattable|IFormattable 인터페이스 (System)]]: 개체의 값을 문자열으로 나타내는 함수들을 제공합니다.
 
 ## 별칭
+[[AsyncCallback|AsyncCallback 별칭 (System)]]: `std::function<void(IAsyncResult)>`의 별칭입니다.<br>
 [[Boolean|Boolean 별칭 (System)]]: `bool`의 별칭입니다.<br>
 [[Byte|Byte 별칭 (System)]]: `std::uint8_t`의 별칭입니다.<br>
 [[Double|Double 별칭 (System)]]: `double`의 별칭입니다.<br>
