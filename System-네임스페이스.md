@@ -1,4 +1,4 @@
-수정 시간: 2016년 10월 16일 오후 9시 18분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 16일 오후 10시 11분 (UTC+9)<br><br>
 System 네임스페이스에는 기본적인 클래스나 인터페이스 등이 포함되어 있습니다.
 
 ## 하위 네임스페이스
@@ -8,7 +8,8 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[IO|System.IO 네임스페이스]]: 파일 입출력과 관련된 기능들이 포함되어 있습니다.<br>
 [[Runtime|System.Runtime 네임스페이스]]: 런타임과 관련된 기능들이 포함되어 있습니다.<br>
 [[Threading|System.Threading 네임스페이스]]: 쓰레드와 관련된 기능들이 포함되어 있습니다.<br>
-[[Windows|System.Windows 네임스페이스]]: Windows 전용 기능들이 준비되어 있습니다. WIN32 정의가 있어야 사용할 수 있습니다.
+[[Windows|System.Windows 네임스페이스]]: Windows 전용 기능들이 준비되어 있습니다. WIN32 정의가 있어야 사용할 수 있습니다.<br>
+[[Xml|System.Xml 네임스페이스]]: Xml과 관련된 기능들이 준비되어 있습니다.
 
 ## 클래스
 [[ArgumentException|ArgumentException 클래스 (System)]]: 인자가 잘못 되었을때 발생합니다.<br>
