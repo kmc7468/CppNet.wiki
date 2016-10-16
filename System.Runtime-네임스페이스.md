@@ -6,7 +6,7 @@
   - System.Runtime
 
 ## 하위 네임스페이스
-[[ConstrainedExecution|System.Runtime.ConstrainedExecution 네임스페이스]]
+[[ConstrainedExecution|System.Runtime.ConstrainedExecution 네임스페이스]]<br>
 [[InteropServices|System.Runtime.InteropServices 네임스페이스]]
 
 ## 버전 정보
