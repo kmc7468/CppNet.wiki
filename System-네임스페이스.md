@@ -1,12 +1,14 @@
-수정 시간: 2016년 10월 18일 오후 8시 28분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 22일 오후 10시 57분 (UTC+9)<br><br>
 System 네임스페이스에는 기본적인 클래스나 인터페이스 등이 포함되어 있습니다.
 
 ## 하위 네임스페이스
 [[Collections|System.Collections 네임스페이스]]: 컨테이너와 관련된 인터페이스가 포함되어 있습니다.<br>
+[[ComponentModel|System.ComponentModel 네임스페이스]]<br>
 [[Drawing|System.Drawing 네임스페이스]]: 드로우(Draw)와 관련된 클래스가 포함되어 있습니다.<br>
 [[Globalization|System.Globalization 네임스페이스]]: 세계화를 위한 클래스, 열거형 등이 포함되어 있습니다.<br>
 [[IO|System.IO 네임스페이스]]: 파일 입출력과 관련된 기능들이 포함되어 있습니다.<br>
 [[Runtime|System.Runtime 네임스페이스]]: 런타임과 관련된 기능들이 포함되어 있습니다.<br>
+[[Text|System.Text 네임스페이스]]<br>
 [[Threading|System.Threading 네임스페이스]]: 쓰레드와 관련된 기능들이 포함되어 있습니다.<br>
 [[Xml|System.Xml 네임스페이스]]: Xml과 관련된 기능들이 준비되어 있습니다.
 
