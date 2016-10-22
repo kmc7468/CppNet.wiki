@@ -1,4 +1,4 @@
-수정 시간: 2016년 10월 3일 오후 10시 30분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 22일 오후 10시 56분 (UTC+9)<br><br>
 컨테이너와 관련된 템플릿 클래스, 템플릿 인터페이스 등을 제공합니다.
 
 ## 네임스페이스 계층도
@@ -12,6 +12,7 @@
 
 ## 인터페이스
 **T** [[ICollection|ICollection 인터페이스 (System.Collections.Generic)]]<br>
+**T** [[IDictionary|IDictionary 인터페이스 (System.Collections.Generic)]]<br>
 **T** [[IEnumerable|IEnumerable 인터페이스 (System.Collections.Generic)]]<br>
 **T** [[IEnumerator|IEnumerator 인터페이스 (System.Collections.Generic)]]<br>
 **T** [[IList|IList 인터페이스 (System.Collections.Generic)]]
