@@ -20,6 +20,7 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[Char|Char 클래스 (System)]]: 유니코드 문자를 나타낼때 사용합니다.<br>
 [[DateTime|DateTime 클래스 (System)]]: 날짜와 시간을 나타냅니다.<br>
 [[DoubleT|DoubleT 클래스 (System)]]: Double 별칭을 기반으로 둔 확장 8바이트 실수입니다.<br>
+[[EventArgs|EventArgs 클래스 (System)]]: 이벤트 인자들의 부모 클래스입니다.<br>
 [[Exception|Exception 클래스 (System)]]: 런타임시 발생하는 오류입니다.<br>
 [[FormatException|FormatException 클래스 (System)]]: 포맷 또는 구성이 잘못되어 발생하는 오류입니다.<br>
 [[Guid|Guid 클래스 (System)]]: Guid와 관련된 기능들을 제공합니다.<br>
@@ -41,17 +42,20 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[IConvertible|IConvertible 인터페이스 (System)]]: 다른 데이터 형식으로 변환하는 추상 함수들을 제공합니다.<br>
 [[IEquatable<T>|IEquatable<T> 인터페이스 (System)]]: 인스턴스의 비교를 위한 추상 함수를 제공합니다.<br>
 [[IFormatProvider|IFormatProvider 인터페이스 (System)]]: 서식 지정을 제어하는 메커니즘을 제공합니다.<br>
-[[IFormattable|IFormattable 인터페이스 (System)]]: 개체의 값을 문자열으로 나타내는 함수들을 제공합니다.
+[[IFormattable|IFormattable 인터페이스 (System)]]: 개체의 값을 문자열으로 나타내는 함수들을 제공합니다.<br>
+[[IServiceProvider|IServiceProvider 인터페이스 (System)]]
 
 ## 별칭
 [[AsyncCallback|AsyncCallback 별칭 (System)]]: `std::function<void(IAsyncResult)>`의 별칭입니다.<br>
 [[Boolean|Boolean 별칭 (System)]]: `bool`의 별칭입니다.<br>
 [[Byte|Byte 별칭 (System)]]: `std::uint8_t`의 별칭입니다.<br>
 [[Double|Double 별칭 (System)]]: `double`의 별칭입니다.<br>
+**T** [[EventHandler|EventHandler 별칭 (System)]]: `std::function<void(Object, TEventArgs)>`의 별칭입니다.<br>
 **T** [[Func|Func 별칭 (System)]]: `std::function`의 별칭입니다.<br>
 [[Int16|Int16 별칭 (System)]]: `std::int16_t`의 별칭입니다.<br>
 [[Int32|Int32 별칭 (System)]]: `std::int32_t`의 별칭입니다.<br>
 [[Int64|Int64 별칭 (System)]]: `std::int64_t`의 별칭입니다.<br>
+[[KeyValuePair|KeyValuePair 별칭 (System)]]: `std::pair<TKey, TValue>`의 별칭입니다.<br>
 [[SByte|SByte 별칭 (System)]]: `std::int8_t`의 별칭입니다.<br>
 [[Single|Single 별칭 (System)]]: `float`의 별칭입니다.<br>
 [[String|String 별칭 (System)]]: `std::string`의 별칭입니다.<br>
