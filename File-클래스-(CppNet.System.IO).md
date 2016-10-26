@@ -1,9 +1,9 @@
-수정 시간: 2016년 10월 15일 오후 9시 45분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 26일 오후 8시 32분 (UTC+9)<br><br>
 파일과 관련된 기능들을 제공합니다.<br>
-**네임스페이스: [[System.IO|System.IO 네임스페이스]]**
+**네임스페이스: [[CppNet.System.IO|CppNet.System.IO 네임스페이스]]**
 
 ## 상속 계층 구조
-- [[System.Object|Object 클래스 (System)]]
+- [[CppNet.System.Object|Object 클래스 (CppNet.System)]]
   - System.IO.File
 
 ## 구문
