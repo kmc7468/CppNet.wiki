@@ -1,6 +1,6 @@
-수정 시간: 2016년 9월 22일 오후 10시 35분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 26일 오후 8시 36분 (UTC+9)<br><br>
 float의 별칭입니다.<br>
-**네임스페이스: [[System|System 네임스페이스]]**
+**네임스페이스: [[CppNet.System|CppNet.System 네임스페이스]]**
 
 ## 구문
 ```using Single = float```
