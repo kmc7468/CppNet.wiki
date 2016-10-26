@@ -1,8 +1,9 @@
-수정 시간: 2016년 10월 22일 오후 10시 53분 (UTC+9)<br><br>
-CppNet 네임스페이스는 .Net framework에 없는 CppNet 만의 독자적인 기능을 포함합니다.
+수정 시간: 2016년 10월 26일 오후 8시 45분 (UTC+9)<br><br>
+CppNet 네임스페이스는 CppNet에 있는 모든 일반적인 함수, 클래스, 인터페이스 등을 포함합니다.
 
 ## 하위 네임스페이스
-[[KMC|CppNet.KMC 네임스페이스]]: static(kmc7468)이 개발한 기능들을 포함하고 있습니다.
+[[KMC|CppNet.KMC 네임스페이스]]: static(kmc7468)이 개발한 기능들을 포함하고 있습니다.<br>
+[[System|CppNet.System 네임스페이스]]: System 네임스페이스에는 기본적인 클래스나 인터페이스 등이 포함되어 있습니다.<br>
 
 ## 클래스
 [[event|event 클래스 (CppNet)]]: 이벤트 처리를 위한 클래스입니다.<br>
