@@ -1,10 +1,10 @@
-수정 시간: 2016년 9월 22일 오후 7시 56분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 26일 오후 8시 28분 (UTC+9)<br><br>
 기본 데이터 형식 및 바이트 배열을 변환할 수 있는 함수들을 제공합니다.<br>
-**네임스페이스: [[System|System 네임스페이스]]**
+**네임스페이스: [[CppNet.System|CppNet.System 네임스페이스]]**
 
 ## 상속 계층 구조
-- [[System.Object|Object 클래스 (System)]]
-  - System.BitConverter
+- [[CppNet.System.Object|Object 클래스 (CppNet.System)]]
+  - CppNet.System.BitConverter
 
 ## 구문
 `class BitConverter final : public Object`
