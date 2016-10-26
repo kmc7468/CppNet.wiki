@@ -11,8 +11,8 @@ CppNet 위키에 오신것을 환영합니다! 이 위키는 줄여서 CNWiki �
 [[정의]]<br>
 [[포함]]<br>
 [[특수 함수]]<br><br>
-[[System 네임스페이스]]<br>
-[[CppNet 네임스페이스]]
+[[CppNet 네임스페이스]]<br>
+[[CppNet.System 네임스페이스]]
 
 ## CppNet 역사
 [[전체 역사 요약본|CppNet 역사]]
