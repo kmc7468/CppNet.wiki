@@ -3,7 +3,7 @@
 
 ## 네임스페이스 계층도
 - [[CppNet|CppNet 네임스페이스]]
-  - [[CppNet.System|System 네임스페이스]]
+  - [[CppNet.System|CppNet.System 네임스페이스]]
     - CppNet.System.Runtime
 
 ## 하위 네임스페이스
