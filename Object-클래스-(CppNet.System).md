@@ -1,6 +1,6 @@
-수정 시간: 2016년 9월 24일 오후 3시 1분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 26일 오후 8시 46분 (UTC+9)<br><br>
 CSClasses가 직접 만든 모든 인터페이스와 클래스, 구조체의 부모 클래스입니다.<br>
-**네임스페이스: [[System|System 네임스페이스]]**
+**네임스페이스: [[CppNet.System|CppNet.System 네임스페이스]]**
 
 ## 상속 계층 구조
 - System.Object
