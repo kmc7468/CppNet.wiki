@@ -1,6 +1,6 @@
-수정 시간: 2016년 9월 20일 오후 8시 29분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 26일 오후 8시 29분 (UTC+9)<br><br>
 이 컴퓨터의 메모리 저장 방식이 BigEndian이면 false, LittleEndian이면 true입니다.<br>
-**네임스페이스: [[System|System 네임스페이스]]**
+**네임스페이스: [[CppNet.System|CppNet.System 네임스페이스]]**
 
 ## 구문
 ```
@@ -8,7 +8,7 @@ public:
     static const Boolean IsLittleEndian
 ```
 ### 필드 값
-**Type:** [[System.Boolean|Boolean 별칭 (System)]]
+**Type:** [[CppNet.System.Boolean|Boolean 별칭 (CppNet.System)]]
 
 ## 설명
 컴퓨터 및 운영체제 환경마다 메모리에 데이터를 저장하는 방법이 다릅니다. 많이 쓰이는 방법으로 BigEndian 과 LittleEndian이 있는데 BigEndian 이면 false, LittleEndian 이면 true입니다.<br>
