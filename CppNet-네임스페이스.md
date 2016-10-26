@@ -3,7 +3,7 @@ CppNet 네임스페이스는 CppNet에 있는 모든 일반적인 함수, 클래
 
 ## 하위 네임스페이스
 [[KMC|CppNet.KMC 네임스페이스]]: static(kmc7468)이 개발한 기능들을 포함하고 있습니다.<br>
-[[System|CppNet.System 네임스페이스]]: System 네임스페이스에는 기본적인 클래스나 인터페이스 등이 포함되어 있습니다.<br>
+[[System|CppNet.System 네임스페이스]]: CppNet.System 네임스페이스에는 .Net Framework에 있는 기본적인 클래스나 인터페이스 등이 포함되어 있습니다.<br>
 
 ## 클래스
 [[event|event 클래스 (CppNet)]]: 이벤트 처리를 위한 클래스입니다.<br>
