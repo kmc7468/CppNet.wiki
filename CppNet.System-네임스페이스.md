@@ -33,7 +33,7 @@ System 네임스페이스에는 기본적인 클래스나 인터페이스 등이
 [[InvalidOperationException|InvalidOperationException 클래스 (CppNet.System)]]: 함수 호출이 유효하지 않을때 발생하는 오류입니다.<br>
 [[Math|Math 클래스 (CppNet.System)]]: 수학과 관련된 함수와 상수 등이 제공됩니다.<br>
 [[NotImplementedException|NotImplementedException 클래스 (CppNet.System)]]: 함수 등이 구현되지 않았을때 발생하는 오류입니다.<br>
-[[Object|Object 클래스 (CppNet.System)]]: CSClasses가 직접 만든 모든 인터페이스와 클래스, 구조체의 부모 클래스입니다.<br>
+[[Object|Object 클래스 (CppNet.System)]]: CppNet의 모든 클래스의 부모 클래스입니다.<br>
 [[Random|Random 클래스 (CppNet.System)]]: 난수를 생성합니다.<br>
 [[SystemException|SystemException 클래스 (CppNet.System)]]: 시스템과 관련된 런타임 오류입니다.<br>
 [[TimeSpan|TimeSpan 클래스 (CppNet.System)]]: 시간 간격을 나타냅니다.<br>
