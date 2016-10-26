@@ -1,9 +1,9 @@
-수정 시간: 2016년 9월 23일 오후 8시 9분 (UTC+9)<br><br>
+수정 시간: 2016년 10월 26일 오후 8시 40분 (UTC+9)<br><br>
 수학과 관련된 함수와 상수 등이 제공됩니다.<br>
-**네임스페이스: [[System|System 네임스페이스]]**
+**네임스페이스: [[CppNet.System|CppNet.System 네임스페이스]]**
 
 ## 상속 계층 구조
-- [[System.Object|Object 클래스 (System)]]
+- [[CppNet.System.Object|Object 클래스 (CppNet.System)]]
   - System.Math
 
 ## 구문
